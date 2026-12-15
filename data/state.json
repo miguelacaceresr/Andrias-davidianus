@@ -1,18 +1,21 @@
 {
-  "last_run": "2026-12-14",
+  "last_run": "2026-12-15",
   "used_ids": [
+    3,
     4,
     5,
     7,
     8,
     9,
     10,
+    12,
     13,
     16,
     19,
+    20,
     22
   ],
-  "total_solved": 318,
+  "total_solved": 321,
   "history": [
     {
       "date": "2026-08-27",
@@ -2767,6 +2770,32 @@
           "slug": "median-of-two-sorted-arrays",
           "difficulty": "Hard",
           "leetcode_url": "https://leetcode.com/problems/median-of-two-sorted-arrays/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "problems": [
+        {
+          "id": 3,
+          "title": "Palindrome Number",
+          "slug": "palindrome-number",
+          "difficulty": "Easy",
+          "leetcode_url": "https://leetcode.com/problems/palindrome-number/"
+        },
+        {
+          "id": 12,
+          "title": "Longest Substring Without Repeating Characters",
+          "slug": "longest-substring-without-repeating-characters",
+          "difficulty": "Medium",
+          "leetcode_url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/"
+        },
+        {
+          "id": 20,
+          "title": "Merge k Sorted Lists",
+          "slug": "merge-k-sorted-lists",
+          "difficulty": "Hard",
+          "leetcode_url": "https://leetcode.com/problems/merge-k-sorted-lists/"
         }
       ]
     }
