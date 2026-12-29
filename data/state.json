@@ -1,30 +1,11 @@
 {
-  "last_run": "2026-12-28",
+  "last_run": "2026-12-29",
   "used_ids": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
     7,
-    8,
-    9,
-    10,
-    11,
-    12,
     13,
-    14,
-    15,
-    16,
-    17,
-    18,
-    19,
-    20,
-    21,
-    22
+    19
   ],
-  "total_solved": 360,
+  "total_solved": 363,
   "history": [
     {
       "date": "2026-08-27",
@@ -3136,6 +3117,32 @@
           "slug": "longest-substring-without-repeating-characters",
           "difficulty": "Medium",
           "leetcode_url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/"
+        },
+        {
+          "id": 19,
+          "title": "Median of Two Sorted Arrays",
+          "slug": "median-of-two-sorted-arrays",
+          "difficulty": "Hard",
+          "leetcode_url": "https://leetcode.com/problems/median-of-two-sorted-arrays/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "problems": [
+        {
+          "id": 7,
+          "title": "Maximum Subarray",
+          "slug": "maximum-subarray",
+          "difficulty": "Easy",
+          "leetcode_url": "https://leetcode.com/problems/maximum-subarray/"
+        },
+        {
+          "id": 13,
+          "title": "3Sum",
+          "slug": "3sum",
+          "difficulty": "Medium",
+          "leetcode_url": "https://leetcode.com/problems/3sum/"
         },
         {
           "id": 19,
