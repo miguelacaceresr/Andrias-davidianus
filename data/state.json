@@ -1,11 +1,14 @@
 {
-  "last_run": "2026-12-29",
+  "last_run": "2026-12-30",
   "used_ids": [
+    5,
     7,
     13,
-    19
+    18,
+    19,
+    21
   ],
-  "total_solved": 363,
+  "total_solved": 366,
   "history": [
     {
       "date": "2026-08-27",
@@ -3150,6 +3153,32 @@
           "slug": "median-of-two-sorted-arrays",
           "difficulty": "Hard",
           "leetcode_url": "https://leetcode.com/problems/median-of-two-sorted-arrays/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "problems": [
+        {
+          "id": 5,
+          "title": "Merge Two Sorted Lists",
+          "slug": "merge-two-sorted-lists",
+          "difficulty": "Easy",
+          "leetcode_url": "https://leetcode.com/problems/merge-two-sorted-lists/"
+        },
+        {
+          "id": 18,
+          "title": "Coin Change",
+          "slug": "coin-change",
+          "difficulty": "Medium",
+          "leetcode_url": "https://leetcode.com/problems/coin-change/"
+        },
+        {
+          "id": 21,
+          "title": "Trapping Rain Water",
+          "slug": "trapping-rain-water",
+          "difficulty": "Hard",
+          "leetcode_url": "https://leetcode.com/problems/trapping-rain-water/"
         }
       ]
     }
